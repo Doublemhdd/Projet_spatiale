@@ -1,0 +1,26 @@
+\section{Données}
+L'imagerie satellitaire permet un suivi à l'échelle provinciale~[3]. Sur 75 provinces et préfectures, 67 comptent au moins 100 pixels agricoles admissibles. Le panel équilibré comprend \textbf{1\,675 observations} sur 25 campagnes. Les pics annuels reposent sur 26,82 millions de mesures satellitaires valides agrégées dans Google Earth Engine.
+
+\begingroup
+\fontsize{10.65}{13.25}\selectfont\renewcommand{\arraystretch}{1.38}
+\begin{tabularx}{\linewidth}{@{}>{\bfseries}p{.194\linewidth}>{\raggedright\arraybackslash}p{.220\linewidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Mesure & \textbf{Source} & \textbf{Définition}\\
+\midrule
+Terres cultivées & ESA WorldCover 2020 & Pixels dont au moins 50\,\% de la surface est cultivée. La fraction cultivée détermine leur poids.\\
+Végétation & MODIS MOD13Q1 & Maximum des moyennes agricoles du NDVI sur quatre périodes de 16 jours en mars et avril, à 250~m.\\
+Sécheresse & CHIRPS v3 & Opposé de l'indice standardisé des précipitations ($D=-\mathrm{SPI}$). Période de référence 1991--2020.\\
+Température & ERA5 & Écart de température à 2~m par rapport à la moyenne de 1991 à 2020, en degrés Celsius.\\
+\bottomrule
+\end{tabularx}\par
+\endgroup
+\section{Méthode économétrique}
+Le modèle de Durbin spatial (SDM) tient compte de la dépendance spatiale du NDVI et des conditions climatiques des territoires voisins~[1, 2]. Son équation, estimée par maximum de vraisemblance, s'écrit
+\[
+y_t=\rho W y_t+X_t\beta+WX_t\theta+\alpha+\tau_t\mathbf{1}+\varepsilon_t .
+\]
+Le vecteur $y_t$ regroupe les pics de NDVI de la campagne $t$. $X_t$ réunit les déficits de pluie et les anomalies thermiques de septembre à novembre puis de décembre à février. Une seconde spécification les mesure sur six mois. Les effets fixes $\alpha$ et $\tau_t$ contrôlent les différences permanentes entre territoires et les chocs communs à chaque campagne.
+\par
+La matrice $W$ de contiguïté reine relie les territoires qui partagent une frontière ou un sommet. La variante hydrographique retient les exutoires communs aux terres cultivées~[4]. Les deux matrices sont normalisées en ligne.
+\graphe[.96]{02_reseaux}
+\legende{Figure 2}{Poids spatiaux de Settat selon les deux définitions du voisinage. Les décomptes incluent les territoires hors champ. Données HydroBASINS, geoBoundaries et \copyright{} contributeurs OpenStreetMap.}

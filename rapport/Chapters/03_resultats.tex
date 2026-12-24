@@ -1,0 +1,32 @@
+\section{Résultats}
+\titre{\imp{H1}\enspace Autocorrélation spatiale}
+L'indice de Moran moyen du NDVI atteint \textbf{0,764} et reste positif après retrait des effets fixes (\textbf{0,545}, $p=0,0001$ sur 9\,999 permutations). Dans le SDM saisonnier, le coefficient spatial atteint $\hat{\rho}=0,800$ et l'indice de Moran moyen des résidus s'établit à $-0,014$.
+
+\titre{\imp{H2}\enspace Effet local du déficit pluviométrique}
+Pour une baisse d'une unité du SPI, le recul local du pic de NDVI est estimé à 0,0157 point si le déficit survient en automne ($p=0,006$) et à 0,0066 point en hiver ($p=0,354$). L'écart entre les deux estimations n'est pas significatif ($p=0,353$).
+\graphe{03_impacts}
+\legende{Figure 3}{Variation du pic de NDVI pour une baisse d'une unité du SPI. Les intervalles de confiance à 95\,\% sont estimés par retrait successif de chaque campagne. Le cumul sur six mois est estimé séparément.}
+
+\titre{Décomposition des effets de septembre à février}
+Pour le déficit $D$, la matrice des impacts est $M_D=(I-\rho W)^{-1}(\beta_D I+\theta_D W)$. L'effet direct est la moyenne des éléments diagonaux. L'effet indirect est la moyenne des sommes par colonne hors diagonale.
+\par
+\begingroup
+\fontsize{11}{13.4}\selectfont\renewcommand{\arraystretch}{1.32}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+\textbf{Portée de l'effet} & \textbf{Estimation} & \textbf{Intervalle à 95\,\%} & \textbf{Valeur $p$}\\
+\midrule
+Direct (territoire touché) & $-0,0187$ & $[-0,0293\,;\,-0,0082]$ & $0,0012$\\
+Indirect (66 autres territoires) & $-0,0243$ & $[-0,0548\,;\,+0,0062]$ & $0,1135$\\
+\quad\textit{dont voisins contigus} & $-0,0119$ & $[-0,0272\,;\,+0,0033]$ & $0,1199$\\
+\midrule
+Total & $-0,0430$ & $[-0,0675\,;\,-0,0185]$ & $0,0014$\\
+\bottomrule
+\end{tabular*}\par
+\endgroup
+\legende{Tableau 1}{Effets moyens en points de NDVI pour une baisse d'une unité du SPI, avec la matrice de contiguïté. Les voisins contigus sont inclus dans l'effet indirect.}
+\par
+L'effet direct du déficit cumulé (\textbf{$-0,0187$ point de NDVI}) reste significatif au seuil de 5\,\% après correction de Holm sur 40 tests ($p=0,048$). Le retrait successif de blocs de cinq campagnes accroît l'incertitude ($p=0,052$).
+
+\titre{\imp{H3}\enspace Diffusion aux territoires voisins}
+Sur six mois, la réponse cumulée des voisins est estimée à $-0,0119$ point de NDVI pour les territoires contigus ($p=0,120$) et à $-0,0070$ pour ceux qui partagent un exutoire ($p=0,552$). Aucune des deux estimations ne permet de conclure à une transmission du choc.
