@@ -1,0 +1,25 @@
+annee,edition,entete,url,classeur,onglet,col_production,col_superficie,sha256_archive
+2001,2002,2000-2001,https://www.hcp.ma/file/247142/,Agriculture.xls,13,G,F,4a60b98fdff35d77fc50a9f8b84143c39de13868643a832d5d46e7785bcf053a
+2002,2003,2001-2002,https://www.hcp.ma/file/247143/,Agriculture.xls,13,B,C,b916abb779a4e35e97538b94fcef860191e0a3ff04133f4acaa19aae572bc73f
+2003,2004,2002-2003,https://www.hcp.ma/file/247144/,Agriculture.xls,13,B,C,a4173b42d013df47e0efc6c0231ab3848548b9ee86cfc5ff649eae285d36a70f
+2004,2005,2003-2004,https://www.hcp.ma/file/247145/,Agriculture.xls,13,B,C,53dcea754548f067adc4150ba982830e85b56bd9cb31e577a9cd051d6c454c21
+2005,2006,2004-2005,https://www.hcp.ma/file/247146/,Agriculture.xls,13,B,C,0da6617c34e307ee771e184fc55d31b326372f42c46b9c1a3a41d699f7a94418
+2006,2007,2005-2006,https://www.hcp.ma/file/247147/,Agriculture 07.xls,13,B,C,98be2f9559e68266dcf4b06704844723674a5bac1ee8ec4faeb046d1a0ae61c0
+2007,2008,2006-2007,https://www.hcp.ma/file/247148/,Agriculture.xls,3,B,C,d5ade0d3f5870b5a7ffe122cbdccb1b9c12aa5066f7da7b91a9850d0e287778f
+2008,2009,2007-2008,https://www.hcp.ma/file/247149/,Agriculture1.xls,3,B,C,9ccc441807b6cccf15d916d67b1d125016c03d70adf312305803d5a4ff6e5d02
+2009,2010,2008-2009,https://www.hcp.ma/file/247150/,agriculture/Agriculture.xls,3,B,C,6b3481bc6e31a038a4551fe607862e86deb23cb456959679b285921b0bb240e1
+2010,2011,2009-2010,https://www.hcp.ma/file/247151/,Agriculture/Agriculture 2011.xls,3,B,C,f05b160c39a43cdac00cfe50a3de336ad4dc54cad1d45ecfdf56d450badadccf
+2011,2012,2010-2011,https://www.hcp.ma/file/247152/,Agri3.xlsx,3,B,C,a8c85b90fd211f98cd5990b95188ae0d3a1b4a4b63444f5d114971b03c9cd536
+2012,2014,2011-2012,https://www.hcp.ma/file/247154/,agriculture/Agriculture 2013.xls,3,D,E,2985012350793f3e5d83eea1e7526a2eafbd6c51ee69dc8e6a33aec8ed33a374
+2013,2014,2012-2013,https://www.hcp.ma/file/247154/,agriculture/Agriculture 2013.xls,3,B,C,2985012350793f3e5d83eea1e7526a2eafbd6c51ee69dc8e6a33aec8ed33a374
+2014,2015,2013-2014*,https://www.hcp.ma/file/247155/,agriculture/Agriculture 2014.xls,3,B,C,d36dc16e11de3466c62948bda76e0faeecdca8668c525f1e3449c3516452d8c8
+2015,2016,2014-2015*,https://www.hcp.ma/file/247156/,agriculture/Agriculture 2015 fin.xls,3,B,C,7bb62cd94b8960c27f30f0e3d0009eaf9659a259b6a46eea644ea6cac7a6a516
+2016,2017,2015-2016*,https://www.hcp.ma/file/247157/,3-Agriculture/3-Agriculture 2017.xlsx,3,B,C,97052c0636990ba7d633fce295685b55175ca36e59fde4a85d9704c477b5566f
+2017,2018,2016-2017*,https://www.hcp.ma/file/248144/,Agriculture.xlsx,3,B,C,5a3d217bd0b59a9dbb193d3e7758305e6b19c635f90e822799334ac4cb8df543
+2018,2019,2017-2018*,https://www.hcp.ma/file/248145/,2.1 Agriculture 2019.xlsx,3,B,C,fc4be0184eb214161aee918d1088d58007a778341295bcf84fab3f428e09f5dd
+2019,2020,2018-2019*,https://www.hcp.ma/file/248146/,3.AGRICULTURE A.S2020.xlsx,"AG,3",B,C,db19b3f404148e55ae8b05666cc9618757c5b529752133f080e0b79f74de6dec
+2020,2022,2019-2020,https://www.hcp.ma/file/248148/,3. Agriculture_AS 2022.xlsx,"AG,3",D,E,dc0776240c7301ec8197babdaa6d81720ada1248d62709a3200ca17ae02bc339
+2021,2022,2020-2021*,https://www.hcp.ma/file/248148/,3. Agriculture_AS 2022.xlsx,"AG,3",B,C,dc0776240c7301ec8197babdaa6d81720ada1248d62709a3200ca17ae02bc339
+2022,2023,2022-2021*,https://www.hcp.ma/file/248149/,3. Agriculture_AS 2023.xlsx,"AG,3",B,C,95c1e48b8c9f0e4cbe7c8fdfc60a0225dbd70b15ab937b6fedf8cf59f83833b2
+2023,2025,2023-2022Rم,https://www.hcp.ma/file/248151/,3. Agriculture_AS 20252.xlsx,"AG,3",D,E,1df6bd8451bb62478c65c90b77ea77eb1ca825640450507cb685c107ecd1bf89
+2024,2025,2024-2023*,https://www.hcp.ma/file/248151/,3. Agriculture_AS 20252.xlsx,"AG,3",B,C,1df6bd8451bb62478c65c90b77ea77eb1ca825640450507cb685c107ecd1bf89
