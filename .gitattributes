@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.csv -text
+*.geojson -text
+*.zip binary
+*.tif binary
+*.png binary
+*.pdf binary
+*.npz binary
+*.ipynb text eol=lf
