@@ -1,0 +1,76 @@
+id_prov,id_num,province,region,nb_pixels,pics_disponibles,panel67,statut
+MA01051,1,Al Hoceima,Tanger-Tétouan-Al Hoceima,1122,25,1,retenu
+MA01151,2,Chefchaouen,Tanger-Tétouan-Al Hoceima,1301,25,1,retenu
+MA01227,3,Fahs-Anjra,Tanger-Tétouan-Al Hoceima,675,25,1,retenu
+MA01331,4,Larache,Tanger-Tétouan-Al Hoceima,14919,25,1,retenu
+MA01405,5,Ouezzane,Tanger-Tétouan-Al Hoceima,7022,25,1,retenu
+MA01511,6,Tanger-Assilah,Tanger-Tétouan-Al Hoceima,4809,25,1,retenu
+MA01571,7,Tétouan,Tanger-Tétouan-Al Hoceima,2021,25,1,retenu
+MA01573,8,M'diq-Fnideq,Tanger-Tétouan-Al Hoceima,441,25,1,retenu
+MA02113,9,Berkane,Oriental,8870,25,1,retenu
+MA02167,10,Driouch,Oriental,3364,25,1,retenu
+MA02251,11,Figuig,Oriental,578,25,1,retenu
+MA02265,12,Guercif,Oriental,6521,25,1,retenu
+MA02275,13,Jerada,Oriental,9724,25,1,retenu
+MA02381,14,Nador,Oriental,12489,25,1,retenu
+MA02411,15,Oujda-Angad,Oriental,16662,25,1,retenu
+MA02533,16,Taourirt,Oriental,17501,25,1,retenu
+MA03061,17,Meknès,Fès-Meknès,17344,25,1,retenu
+MA03131,18,Boulemane,Fès-Meknès,3439,25,1,retenu
+MA03171,19,El Hajeb,Fès-Meknès,16907,25,1,retenu
+MA03231,20,Fès,Fès-Meknès,2628,25,1,retenu
+MA03271,21,Ifrane,Fès-Meknès,7113,25,1,retenu
+MA03451,22,Sefrou,Fès-Meknès,9590,25,1,retenu
+MA03531,23,Taounate,Fès-Meknès,39561,25,1,retenu
+MA03561,24,Taza,Fès-Meknès,14139,25,1,retenu
+MA03591,25,Moulay Yacoub,Fès-Meknès,13338,25,1,retenu
+MA04281,26,Kénitra,Rabat-Salé-Kénitra,34295,25,1,retenu
+MA04291,27,Khémisset,Rabat-Salé-Kénitra,61052,25,1,retenu
+MA04421,28,Rabat,Rabat-Salé-Kénitra,166,25,1,retenu
+MA04441,29,Salé,Rabat-Salé-Kénitra,3455,25,1,retenu
+MA04481,30,Sidi Kacem,Rabat-Salé-Kénitra,44910,25,1,retenu
+MA04491,31,Sidi Slimane,Rabat-Salé-Kénitra,14065,25,1,retenu
+MA04501,32,Skhirate-Témara,Rabat-Salé-Kénitra,8317,25,1,retenu
+MA05081,33,Azilal,Béni Mellal-Khénifra,11774,25,1,retenu
+MA05091,34,Béni Mellal,Béni Mellal-Khénifra,18900,25,1,retenu
+MA05255,35,Fquih Ben Salah,Béni Mellal-Khénifra,36248,25,1,retenu
+MA05301,36,Khénifra,Béni Mellal-Khénifra,21052,25,1,retenu
+MA05311,37,Khouribga,Béni Mellal-Khénifra,34791,25,1,retenu
+MA06111,38,Benslimane,Casablanca-Settat,24339,25,1,retenu
+MA06117,39,Berrechid,Casablanca-Settat,43426,25,1,retenu
+MA06141,40,Casablanca,Casablanca-Settat,356,25,1,retenu
+MA06181,41,El Jadida,Casablanca-Settat,55317,25,1,retenu
+MA06355,42,Médiouna,Casablanca-Settat,2707,25,1,retenu
+MA06371,43,Mohammadia,Casablanca-Settat,3016,25,1,retenu
+MA06385,44,Nouaceur,Casablanca-Settat,6132,25,1,retenu
+MA06461,45,Settat,Casablanca-Settat,101997,25,1,retenu
+MA06467,46,Sidi Bennour,Casablanca-Settat,52698,25,1,retenu
+MA07041,47,Al Haouz,Marrakech-Safi,11049,25,1,retenu
+MA07161,48,Chichaoua,Marrakech-Safi,21784,25,1,retenu
+MA07191,49,El Kelâa Des-Sraghna,Marrakech-Safi,42914,25,1,retenu
+MA07211,50,Essaouira,Marrakech-Safi,18644,25,1,retenu
+MA07351,51,Marrakech,Marrakech-Safi,12170,25,1,retenu
+MA07427,52,Rehamna,Marrakech-Safi,48414,25,1,retenu
+MA07431,53,Safi,Marrakech-Safi,54129,25,1,retenu
+MA07585,54,Youssoufia,Marrakech-Safi,36227,25,1,retenu
+MA08201,55,Errachidia,Drâa-Tafilalet,840,25,1,retenu
+MA08363,56,Midelt,Drâa-Tafilalet,3374,25,1,retenu
+MA08401,57,Ouarzazate,Drâa-Tafilalet,302,25,1,retenu
+MA08577,58,Tinghir,Drâa-Tafilalet,412,25,1,retenu
+MA08587,59,Zagora,Drâa-Tafilalet,903,25,1,retenu
+MA09001,60,Agadir-Ida-Ou-Tanane,Souss-Massa,1074,25,1,retenu
+MA09163,61,Chtouka-Aït Baha,Souss-Massa,7559,25,1,retenu
+MA09273,62,Inezgane-Aït Melloul,Souss-Massa,816,25,1,retenu
+MA09541,63,Taroudannt,Souss-Massa,22552,25,1,retenu
+MA09551,64,Tata,Souss-Massa,291,25,1,retenu
+MA09581,65,Tiznit,Souss-Massa,1116,25,1,retenu
+MA10071,,Assa-Zag,Guelmim-Oued Noun,0,0,0,aucun_pixel_admissible
+MA10261,66,Guelmim,Guelmim-Oued Noun,2529,25,1,retenu
+MA10473,67,Sidi Ifni,Guelmim-Oued Noun,337,25,1,retenu
+MA10521,,Tan-Tan,Guelmim-Oued Noun,12,25,0,moins_de_100_pixels
+MA11121,,Boujdour,Laâyoune-Sakia El Hamra,0,0,0,aucun_pixel_admissible
+MA11221,,Es-Semara,Laâyoune-Sakia El Hamra,0,0,0,aucun_pixel_admissible
+MA11321,,Laâyoune,Laâyoune-Sakia El Hamra,10,25,0,moins_de_100_pixels
+MA11537,,Tarfaya,Laâyoune-Sakia El Hamra,0,0,0,aucun_pixel_admissible
+MA12066,,Aousserd,Dakhla-Oued Ed-Dahab,0,0,0,aucun_pixel_admissible
+MA12391,,Oued Ed-Dahab,Dakhla-Oued Ed-Dahab,0,0,0,aucun_pixel_admissible
