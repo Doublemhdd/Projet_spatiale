@@ -1,0 +1,14 @@
+mesure,valeur
+pixels_75_GEE,1098549
+pixels_67_GEE,1098527
+couples_potentiels_75_GEE,109854900
+couples_potentiels_67_GEE,109852700
+pixels_valides_au_pic_67_GEE,26815570
+pixels_avec_ref_au_pic_67_GEE,26700199
+dates_prevues_67,6700
+dates_valides_ndvi_67,6558
+dates_valides_stress_67,6558
+couples_QA_valides_67_chaine_locale,105804616
+dates_comparables,6558
+ecart_mediane_abs_NDVI,2.077441496476e-05
+ecart_max_abs_NDVI,0.01204898702402
