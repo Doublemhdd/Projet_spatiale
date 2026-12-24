@@ -1,0 +1,27 @@
+% !TeX program = pdflatex
+% Compiler deux fois depuis ce dossier, par exemple dans Overleaf.
+\documentclass[a4paper,12pt,twoside]{insea}
+\graphicspath{{Images/}}
+\title{Chocs de sécheresse et diffusion spatiale\\ de l'activité agricole au Maroc}
+\sousTitre{Données satellitaires et modèle de Durbin spatial, 2001--2025}
+\input{auteurs.tex}
+\supervisor{Pr. Ilyes Boumahdi}
+\module{Économétrie spatiale}
+\groupe{Groupe 7}
+\date{24 décembre 2026}
+\input{depot.tex}
+\input{mise_en_page.tex}
+\begin{document}
+\color{encre}
+\maketitle
+\input{Chapters/01_question.tex}
+\newpage
+\markboth{Données et méthode}{Données et méthode}
+\input{Chapters/02_methode.tex}
+\newpage
+\markboth{Résultats et robustesse}{Résultats et robustesse}
+\input{Chapters/03_resultats.tex}
+\newpage
+\markboth{Discussion et perspectives}{Discussion et perspectives}
+\input{Chapters/04_discussion.tex}
+\end{document}
